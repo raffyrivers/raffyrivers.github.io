@@ -263,4 +263,3 @@ I think students should have access to AI to introduce them to workflows that ca
 be used. AI can be an excellent tool for solving problems but students learn by solving problems themselves. Using AI takes the opportunity 
 of learning from mistakes and learning by doing from students. Students can offload to much tasks to AI and learn less then if they 
 were to use it more effectivly for learning.
-
