@@ -7,8 +7,6 @@ date: 2026-12-15
 published: true
 ---
 
-*"Reflecting on Software Engineering"*
-
 ## Introduction 
 
 Software engineering covers a wide range and ICS 314 covers quite a few of them. Throughout the term, I have learned quite a bit about these topics like Open Source Software
