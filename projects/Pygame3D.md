@@ -8,7 +8,7 @@ published: true
 labels:
   - Python
   - Pygame
-summary: "A simple tower defence game using SDL media library."
+summary: "Python 3D renderer."
 ---
 
 # Pygame3D 
