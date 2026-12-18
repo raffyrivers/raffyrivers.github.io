@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/resized_pygame.png
+image: img/hero.png
 title: "The Manoa Forums"
 date: 2026
 published: true
