@@ -47,14 +47,23 @@
       "position": "Software Engineer Intern",
       "startDate": "2024-12-0",
       "endDate": "2026-08-20",
-      "website": "https://intersteltechnologies.com/"
+      "website": "https://intersteltechnologies.com/",
+      "highlights": [
+        "Developed and maintained software applications",
+        "Implemented new features based on client requirements",
+        "Collaborated with cross-functional teams to ensure software quality and performance"
+      ]
     },
     {
       "company": "Paniolos, Kapolei, HI",
       "position": "Cook",
       "startDate": "2023-07-01",
       "endDate": "2024-08-20",
-      "website": "https://www.panioloshawaii.com/"
+      "website": "https://www.panioloshawaii.com/",
+      "highlights": [
+        "Prepared and cooked meals for customers",
+        "Maintained kitchen hygiene and safety standards"
+      ]
     }
   ],
   "references": [
