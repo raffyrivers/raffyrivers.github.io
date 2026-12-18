@@ -9,10 +9,8 @@ published: true
 
 ### Introduction 
 
-Questions are an important part of learning. Questions are very important in the field of Software 
-engineering. This may be obvious, but there are questions that can hurt a persons learning and waste 
-peoples time. This is why it is important to ask smart questions that are on topic, clear, thought 
-provoking, and unique. Here is an example of a smart question.
+Questions are an important part of learning. Questions are very important in the field of Software engineering. This may be obvious, but there are questions that can hurt a person's learning and waste people's time. This is why it is important to ask smart questions that are on topic, clear, thought provoking, and unique. Here is an example of a smart question.
+
 
 ### Smart Question
 
@@ -22,11 +20,7 @@ provoking, and unique. Here is an example of a smart question.
 
 >Also a little confused about `glMatrixMode(GL_PROJECTION)` VS `glMatrixMode(GL_MODELVIEW)`.
 
-This is an example of "smart" question. Its an original thought provoking question on a specific function. 
-Its appropriate, helpful, and phrased correctly. The question may be obvious to some, but it's in the OpenGL/Graphics section of
-StackOverflow and asker lets the reader know they are new.
-The question asks why these function are needed and what they do. Eliciting programmers to ask themselves this question 
-and understand these functions enough to explain it thouroghly to the asker. Making this a good question by Eric Raymond's standards.
+This is an example of a “smart” question. It's an original thought provoking question on a specific function. It's appropriate, helpful, and phrased correctly. The question may be obvious to some, but it’s in the OpenGL/Graphics section of StackOverflow and asker lets the reader know they are new. The question asks why these functions are needed and what they do. Eliciting programmers to ask themselves this question and understand these functions enough to explain it thoroughly to the asker. Making this a good question by Eric Raymond’s standards.
 
 #### Answer 
 
@@ -49,7 +43,9 @@ and understand these functions enough to explain it thouroghly to the asker. Mak
 
 ***
 
-This answer provides an detailed and thourough response from another programmer with a clear understanding of the OpenGL API and is able to explain it to the asker and help them understand the functions better. This response not only answers the askers question but answers anyone with the same question later in the future.
+This answer provides a detailed and thorough response from another programmer with a clear understanding of the OpenGL API and is able to explain it to the asker and help them understand the functions better. This response not only answers the askers question but answers anyone with the same question later in the future. 
+
+The following is an example of a "bad" question.
 
 ### Not Smart Question
 ***
@@ -197,6 +193,4 @@ I have verified it against the stated examples and other valid cases but yet can
 
 ***
 
-This question is not too bad. However, the code the programmer provides is messy and unorganized in a way that 
-even the most seasoned programmers would have trouble reading it. The question is also a too long and 
-could possibly be shortened to better get his question across. This question did not receive an answer.
+This question is not too bad. However, the code the programmer provides is messy and unorganized in a way that even the most seasoned programmers would have trouble reading it. The question is also too long and could possibly be shortened to better get his question across. This question did not receive an answer.

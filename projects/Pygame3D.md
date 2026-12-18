@@ -15,7 +15,7 @@ summary: "A simple tower defence game using SDL media library."
 
 Using another rendering library I have grown to like is the pygame library.
 
-This library was one of the first ones I have every used. 
+This library was one of the first ones I have ever used. 
 
 The code was later used in the Star Fleet II Deluxe Demo project I helped create.
 
