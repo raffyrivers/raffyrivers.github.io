@@ -1,11 +1,3 @@
----
-layout: essay
-type: essay
-title: "Typescript Review"
-# All dates must be YYYY-MM-DD format!
-date: 2026-09-09
-published: true
----
 
 <p align="center">
     <img  width="150px" class="rounded float-start pe-4" src="../img/typescript.png">

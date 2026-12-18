@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Recreational Programming"
+title: "Programming Freedom"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-09
 published: true
@@ -31,9 +31,17 @@ skills will help with different goals in the future, letting them achieve these 
 I have made several projects and learned about some interesting and useful programming tools. One of my programming 
 sessions had me create a simple tower defense game I called "Turret Game". I made "Turret Game" in C++ using the C media
 library SDL. This library is heavily documented and very powerful with a wide variety of use cases. Creating this 
-allowed me to apply the programming skills I have learned in both school and on my free time. 
+allowed me to apply the programming skills I have learned in both school and on my free time.
+
+### Give It a Try
+
+To anyone interested, give it a shot. Even if you've never programmed a day in your life or you don't work in software, you should still do it. You can start
+small and eventually be able to build bigger and more fulfilling projects in the future. The projects don't need to be useful or anything,
+you can literally make anything you want. The nonstop possibilities is what attracted me. You may also learn something outside of software
+engineering.
 
 #### More 
 
 If you are interested in SDL and its capabilities [here](https://www.libsdl.org/) is a link to SDL main page. Here are some [examples](https://itch.io/games/made-with-sdl") of SDL games. 
 
+Not interested in games. Thats fine. [Here are some examples of whats possible with recreational programming.](https://github.com/topics/recreational-programming)

@@ -1,11 +1,3 @@
----
-layout: essay
-type: essay
-title: "UI Frameworks Review"
-# All dates must be YYYY-MM-DD format!
-date: 2026-10-08
-published: true
----
 <p align="center">
     <img  width="250px" class="rounded float-start pe-4" src="../img/UIFrameWorks.jpg">
 </p>
