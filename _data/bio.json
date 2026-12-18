@@ -30,27 +30,31 @@
       "endDate": "Present",
       "courses": [
       ]
+    },
+    {
+      "institution": "Leeward Community College, Pearl City, HI",
+      "area": "Natural Sciences",
+      "studyType": "A.S.",
+      "startDate": "2023-08-01",
+      "endDate": "2026-05-20",
+      "courses": [
+      ]
     }
   ],
   "work": [
     {
-      
+      "company": "Interstel Technologies, Honolulu, HI",
+      "position": "Software Engineer Intern",
+      "startDate": "2024-12-0",
+      "endDate": "2026-08-20",
+      "website": "https://intersteltechnologies.com/"
     },
     {
-      
-    }
-  ],
-  "volunteer": [
-    {
-      
-    },
-    {
-      
-    }
-  ],
-  "awards": [
-    {
-      
+      "company": "Paniolos, Kapolei, HI",
+      "position": "Cook",
+      "startDate": "2023-07-01",
+      "endDate": "2024-08-20",
+      "website": "https://www.panioloshawaii.com/"
     }
   ],
   "references": [
